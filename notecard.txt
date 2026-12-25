@@ -77,22 +77,22 @@ Português [pt]: Bored of Notice é um mural comunitário gratuito. Para partici
 
 [FAQ]
 # Question | answer: short reply. Delete the whole [FAQ] section to hide the box.
-Can I save or share something? | answer: Yes. Press Save on a listing to keep it on this device only. Nobody else can see your saved list. Press Share to send it to someone. Open Filters at the top and choose Saved to see your list.
-Can I pick what I like? | answer: Yes. Press More, then choose My interests. Your picks stay on this device only. We use them to choose your daily suggestion, and Filters gets a My interests button.
-Does it work offline? | answer: After one visit, yes. The page and the last notecard are kept on your device, so it opens without signal. We show a note when you are looking at a saved copy.
+Can I save or share something? | answer: Yes. Press More on a listing, then Save to keep it on this device only, or Share to send it to someone. Nobody else can see your saved list. To see it, press Menu, then Filters, then Saved.
+Can I pick what I like? | answer: Yes. Press Menu, then choose under My interests. Your picks stay on this device only. We use them to choose your daily suggestion, and Filters gets a My interests button.
+Does it work offline? | answer: After one visit, yes. The page and the last notecard are kept on your device, so it opens without signal. Without signal, what you see may be out of date.
 Is it free? | answer: The notice board is free to use, with no accounts or adverts. Each activity shows (Free), (Paid) with the amount, (Skill exchange) or (Volunteering), so you know before you go.
 How is the notice board paid for? | answer: It is run by volunteers. Donations, however small, are gratefully received, or you can support a project directly. No pressure, no obligation.
-Is there a simpler view? | answer: Yes. Press More at the top, then Easy mode. It shows one column, stops boxes scrolling inside the page, and removes coloured labels. Press Normal view to go back.
+Is there a simpler view? | answer: Yes. Press Menu, then Bigger, calmer text. Press it again to go back.
 How do I know an entry is up to date? | answer: Each entry can show when it was last checked. Finished events drop off by themselves, and anything not checked for 90 days is marked "Not checked lately".
 How do I send in a listing? | answer: Email hello@bonjour.io with: what, where, when, cost (free or the price), who to ask, and whether people can join. A volunteer checks it and replies within 3 working days. Nothing goes live unchecked.
 What do "Free" and "Paid" mean? | answer: Free means no charge at all. Low cost shows the price, with the date it was last confirmed, because prices change. If a price is wrong, tell us (see Contact us).
-What changed lately? | answer: Example log: 14 Dec: topic filters and Signal sharing added. 7 Dec: works offline for a week. Keep this list short and add a line when something changes.
-Accessibility statement | answer: We tested with Lighthouse, WAVE and axe checks, with the keyboard only, in three colour themes and with larger text. We have not yet tested with real screen readers, and some translations are not checked by fluent speakers. Found a barrier? Tell us (see Contact us).
-Is this site accessible? | answer: We designed it to be, with an Easy mode (bigger text and buttons), a choice of colour themes (including a high-contrast Emerald Matrix) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Contact us) and we will try to fix it.
+What changed lately? | answer: 24 Dec: helper quiz, needs and offers, Add to calendar, and a simpler phone layout. 14 Dec: topic filters and Signal sharing added. Keep this list short and add a line when something changes.
+Accessibility statement | answer: We have run automated checks in one type of web browser, including colour themes and larger text. We have not yet tested with real screen readers, and some translations are not checked by fluent speakers. Found a barrier? Tell us (see Contact us).
+Is this site accessible? | answer: We designed it to be, with bigger, calmer text, adjustable text size, a choice of colour themes (including a high-contrast Emerald Matrix) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Contact us) and we will try to fix it.
 How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
 Do I need an account or an app? | answer: No. Just open this page. There is nothing to install.
-How do I join something? | answer: Press Join in on the item, or contact the organiser listed. Finished activities drop off by themselves.
-How do I share an idea or a worry? | answer: Press Join in on the Vision board or Share feedback. We aim to reply within 24 to 48 hours.
+How do I join something? | answer: Press Join on the item, or contact the organiser listed. Finished activities drop off by themselves.
+How do I share an idea or a worry? | answer: Press Join on the Vision board, or use Share feedback. We aim to reply within 3 working days.
 I have no phone or internet. What can I do? | answer: Ask for a printed copy or a phone call, or ask a friend or buddy to help. See Contact us.
 Who runs this? | answer: It was started by Pandagnome and is looked after by volunteers. Everything listed is shared by other people, so please read our policy.
 Is my information kept? | answer: Only what you choose to send, and only as long as needed. Ask us at any time to remove it.
