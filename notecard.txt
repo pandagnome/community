@@ -3,7 +3,7 @@
 # HOW TO USE
 #  1. Open this file in Notepad (or any text editor) and change it.
 #  2. Save it and upload it over the old one. Keep the name: notecard.txt
-#  3. The website reads it when the page opens or when Update is pressed.
+#  3. The website reads it when the page opens or when "Check for new listings" is pressed.
 #
 # RULES
 #  - Lines starting with # are notes for you. The website ignores them.
@@ -106,7 +106,7 @@ Anyone can start an idea on the Vision board. You do not need to be an expert.
 Etiquette | note: Be kind and welcoming. Everyone starts somewhere.
 Safety & Rules | note: Meet in public places, tell someone where you are going, keep personal details private and never share bank details. If something feels wrong, leave and tell an organiser.
 Getting started | note: Pick a filter, find something near you and press Join in. Or just say hello.
-Tutorial (video) | note: Optional. A short video that opens only if you choose it. | link: https://example.org/tutorial
+Tutorial video (example) | note: Optional. A short video that opens only if you choose it. | link: https://example.org/tutorial
 Labels | note: (Free) costs nothing. (Paid) shows the amount. (Skill exchange) means you give a skill in return. (Volunteering) means you help in some way.
 Checks | note: Checked organiser means we checked their contact details. It is not an ID check. Confirmed means the organiser told us the details are right.
 In an emergency | note: If anyone is in immediate danger, call your local emergency number first, then tell an organiser. Concerns can be raised through Feedback or by email.
@@ -120,7 +120,7 @@ Something new to join | note: Fix-it mornings start this month. Bring something 
 [Features]
 # Tool | note: what it does | status: Available, Optional or Coming soon | link: https://...
 # Languages and Themes have their own buttons. List the other extras here.
-Useful resources | note: Free guides, help lines and local services. | link: https://example.org/resources
+Useful resources (example) | note: Free guides, help lines and local services. | link: https://example.org/resources
 Optional AI Support | note: Always a choice, never a requirement. // * Ordinary automation for interest matching, updates and notifications. // * Human involvement for questions, support and decisions. // * Optional, isolated AI only where there is a demonstrable benefit. // Technology should support people, not replace human connection. A real person is always available to listen, answer and help. | status: Planned
 Community content | note: Music, media, art and literature shared by the community. | status: Coming soon
 Sponsor & Collaboration | note: Want to help or work with us? Get in touch. | link: mailto:hello@bonjour.io
@@ -194,11 +194,11 @@ Park tree planting day | cost: Volunteering, tools provided | reach: Local | tow
 # Method | details   (emails and phone numbers become links automatically)
 Email | hello@bonjour.io
 Accessibility help | hello@bonjour.io
-Phone | 01632 960123
-Text | 07700 900123
-Letter | Bored of Notice, Community Hall, High Street
-Social media | Find us as @bon1
-In person | Sundays at basketball
+Phone (example) | 01632 960123
+Text (example) | 07700 900123
+Letter (example) | Bored of Notice, Community Hall, High Street
+Social (example) | Find us as @bon1
+In person (example) | Sundays at basketball
 
 [Organisers]
 # Who to ask: name | project: ... | contact: ...
