@@ -108,6 +108,7 @@ Safety & Rules | note: Meet in public places, tell someone where you are going, 
 Getting started | note: Pick a filter, find something near you and press Join in. Or just say hello.
 Tutorial (video) | note: Optional. A short video that opens only if you choose it. | link: https://example.org/tutorial
 Labels | note: (Free) costs nothing. (Paid) shows the amount. (Skill exchange) means you give a skill in return. (Volunteering) means you help in some way.
+Checks | note: Checked organiser means we checked their contact details. It is not an ID check. Confirmed means the organiser told us the details are right.
 In an emergency | note: If anyone is in immediate danger, call your local emergency number first, then tell an organiser. Concerns can be raised through Feedback or by email.
 
 [Weekly]
