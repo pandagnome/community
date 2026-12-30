@@ -1,0 +1,106 @@
+# Bored of Notice weekly check. It only reads and reports. It never changes the site.
+# A red cross on a run means something needs a person to look. GitHub can email you about it.
+name: Weekly check
+on:
+  schedule:
+    - cron: "17 8 * * 1"   # Mondays, 08:17 UTC
+  workflow_dispatch:        # lets you press "Run workflow" at any time
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the notecard and links
+        shell: python
+        run: |
+          import os, re, datetime as dt, urllib.request, urllib.error
+          SITE = "https://pandagnome.github.io/community/"
+          KNOWN = set("when date time where venue reach scope town city country location place spaces space status note notes info type kind how mode join project activity for milestone answer a contact phone email link cost price fee charge updated checked priced confirmed verified organiser host until expires who checks".split())
+          today = dt.date.today()
+          fix, know, links = [], [], []
+
+          def day(text):
+              m = re.search(r"\b(\d{4})-(\d\d)-(\d\d)\b", text)
+              if m: y, mo, d = m.groups()
+              else:
+                  m = re.search(r"\b(\d{1,2})[/.\-](\d{1,2})[/.\-](\d{4})\b", text)
+                  if not m: return None
+                  d, mo, y = m.groups()
+              try: return dt.date(int(y), int(mo), int(d))
+              except ValueError: return None
+
+          section, upcoming = "", 0
+          for n, line in enumerate(open("notecard.txt", encoding="utf-8-sig"), 1):
+              line = line.strip()
+              if not line or line.startswith("#"): continue
+              if re.fullmatch(r"\[.+\]", line):
+                  section = line[1:-1].lower(); continue
+              parts = [p.strip() for p in line.split("|")]
+              f = {}
+              for p in parts[1:]:
+                  k, sep, v = p.partition(":")
+                  if sep: f[k.strip().lower()] = v.strip()
+              name = f"Line {n}, {parts[0][:50]}"
+              url = f.get("link", "")
+              if url.startswith("http") and "example." not in url: links.append((url, f"line {n}"))
+              if section not in ("active", "vision"): continue
+              for p in parts[1:]:
+                  k, sep, _ = p.partition(":")
+                  if not sep or k.strip().lower() not in KNOWN:
+                      fix.append(f"{name}: the site will not understand '{p[:40]}'")
+              end = None
+              if "when" in f:
+                  pieces = re.split(r"\s+to\s+|\s+-\s+", f["when"])
+                  end = day(pieces[-1]) or day(pieces[0])
+                  if not day(pieces[0]): fix.append(f"{name}: the date in 'when' cannot be read")
+              for k in ("updated", "checked", "priced"):
+                  if k in f and not re.match(r"\d{4}-\d\d-\d\d", f[k]):
+                      fix.append(f"{name}: write '{k}' as year-month-day, like 2027-03-01")
+              if len(f.get("note", "")) > 90:
+                  fix.append(f"{name}: note is over 90 characters, so the end is cut off")
+              if end and end < today:
+                  know.append(f"{name}: finished on {end}. You can delete this line.")
+                  continue
+              if section == "active" and end and (end - today).days <= 30: upcoming += 1
+              who = f.get("who", "").split()
+              if who:
+                  kind = who[0].lower()
+                  checked = day(f.get("updated", f.get("checked", "")))
+                  if kind not in ("charity", "professional", "volunteer"):
+                      fix.append(f"{name}: 'who' must be charity, professional or volunteer")
+                  elif kind != "volunteer" and not f.get("checks"):
+                      fix.append(f"{name}: label is hidden until you add 'checks:'")
+                  elif not checked:
+                      fix.append(f"{name}: label is hidden until you add 'updated:'")
+                  else:
+                      left = 183 - (today - checked).days
+                      if left < 0: fix.append(f"{name}: label has expired. Check again.")
+                      elif left <= 30: fix.append(f"{name}: label expires in {left} days. Check again.")
+
+          if not upcoming:
+              fix.append("No events in the next 30 days. The board may look empty.")
+          text = open("notecard.txt", encoding="utf-8-sig").read()
+          if re.search(r"^Demo:\s*yes", text, re.M | re.I):
+              know.append("The site is still marked as examples (Demo: yes).")
+          if "hello@bonjour.io" in text:
+              know.append("The stand-in email hello@bonjour.io is still in use.")
+
+          for url, where in [(SITE, "the website itself"), (SITE + "notecard.txt", "the live notecard")] + links:
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 weekly-check"})
+                  urllib.request.urlopen(req, timeout=20).close()
+              except urllib.error.HTTPError as e:
+                  (know if e.code in (403, 429) else fix).append(f"Link ({where}) answered {e.code}: {url}")
+              except Exception as e:
+                  fix.append(f"Link ({where}) did not open: {url}")
+
+          report = ["## Weekly check, " + str(today), "", f"### To fix: {len(fix)}"]
+          report += ["- " + x for x in fix] or ["- Nothing."]
+          report += ["", "### Good to know"] + (["- " + x for x in know] or ["- Nothing."])
+          report = "\n".join(report)
+          print(report)
+          if os.environ.get("GITHUB_STEP_SUMMARY"):
+              open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(report + "\n")
+          raise SystemExit(1 if fix else 0)
