@@ -17,7 +17,7 @@ jobs:
         run: |
           import os, re, datetime as dt, urllib.request, urllib.error
           SITE = "https://pandagnome.github.io/community/"
-          KNOWN = set("when date time where venue reach scope town city country location place spaces space status note notes info type kind how mode join project activity for milestone answer a contact phone email link cost price fee charge updated checked priced confirmed verified organiser host until expires who checks".split())
+          KNOWN = set("when date time where venue reach scope town city country location place spaces space status note notes info type kind how mode join project activity for milestone answer a contact phone email link cost price fee charge updated checked priced confirmed verified organiser host until expires who checks access ages steps".split())
           today = dt.date.today()
           fix, know, links = [], [], []
 
