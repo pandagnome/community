@@ -18,6 +18,7 @@
 #  spaces: 8         status: Cancelled, Full, Moved, Paused, Active
 #  note: extra line  type: Project, Event or Idea      how: In person, Remote or Both
 #  cost: Free | Paid £1 per hour | Skill exchange cooking for DIY help | Volunteering free lunch (shows a (Free), (Paid), (Skill exchange) or (Volunteering) label)
+#  access: Step-free, seats, quiet corner      ages: All ages (both show on their own line; add them to every listing)
 #  type: Need | Offer | Event | Project | Idea (a label to show what it is)
 #  Times are shown as written. For a remote event across countries, give the time zone in note:
 #  priced: 2026-12-01 (the date you last confirmed the price; shows "Price checked 1 Dec" next to a cost: line)
@@ -86,7 +87,8 @@ Is there a simpler view? | answer: Yes. Press Menu, then Bigger, calmer text. Pr
 How do I know an entry is up to date? | answer: Each entry can show when it was last checked. Finished events drop off by themselves, and anything not checked for 90 days is marked "Not checked lately".
 How do I send in a listing? | answer: Email hello@bonjour.io with: what, where, when, cost (free or the price), who to ask, and whether people can join. A volunteer checks it and replies within 3 working days. Nothing goes live unchecked.
 What do "Free" and "Paid" mean? | answer: Free means no charge at all. Low cost shows the price, with the date it was last confirmed, because prices change. If a price is wrong, tell us (see Contact us).
-What changed lately? | answer: 24 Dec: helper quiz, needs and offers, Add to calendar, and a simpler phone layout. 14 Dec: topic filters and Signal sharing added. Keep this list short and add a line when something changes.
+# Keep the next answer short and add to it when something changes.
+What changed lately? | answer: 1 Jan: access and ages on activities, progress shown as steps, and a buddy safety note. 30 Dec: labels showing what was checked, and seven example learning sessions. 24 Dec: helper quiz, needs and offers, Add to calendar, and a simpler phone layout. 14 Dec: topic filters and Signal sharing added.
 Accessibility statement | answer: Checked in December 2026 with PageSpeed Insights (100 on mobile and desktop) and WAVE (no errors). We have not yet tested with screen reader users, and some translations are not checked by fluent speakers. Found a barrier? Tell us (see Contact us).
 Is this site accessible? | answer: We designed it to be, with bigger, calmer text, adjustable text size, a choice of colour themes (including a high-contrast Emerald Matrix) and large buttons, but we cannot promise it works for everyone. If something is hard to use, tell us (see Contact us) and we will try to fix it.
 How do I start a project? | answer: Say what problem it solves, who it helps, what you already have, what is missing, who could help, what it will cost and how it can carry on. Put that in a Vision idea (Share an idea) and an organiser will help you shape it.
@@ -113,9 +115,9 @@ In an emergency | note: If anyone is in immediate danger, call your local emerge
 
 [Weekly]
 # Three short items shown as "This week at Bored of Notice?". Change them once a week.  Heading | note: text
-Something happening | note: Craft and chat afternoon, today at the community hall.
+Something happening | note: Phone and online safety, 8 January at the library.
 Someone doing good | note: Thank you to the Tuesday Knitters for the warm hats.
-Something new to join | note: Fix-it mornings start this month. Bring something broken.
+Something new to join | note: Repair basics, 16 January. Bring something broken.
 
 [Features]
 # Tool | note: what it does | status: Available, Optional or Coming soon | link: https://...
@@ -133,12 +135,12 @@ The Tuesday Knitters | for: Hats and scarves for the winter fair | when: 2026-11
 Amir | for: Fixed 23 bikes and counting | when: 2026-11-04
 
 [Progress]
-# project | 50% | status: Active | milestone: next step
-Tree house | 50% | status: Active | milestone: Frame built, roof next
-Playground | 25% | status: Paused | milestone: Waiting on funding
-Dance hall | 85% | status: Active | milestone: Floor sanded
-Winter fair | 70% | status: Active | milestone: Stalls booked
-Mural wall | 10% | status: Cancelled | milestone: Wall no longer available
+# project | steps: 2 of 4 | status: Active | milestone: next step
+Tree house | steps: 2 of 4 | status: Active | milestone: Build the roof
+Playground | steps: 1 of 4 | status: Paused | milestone: Find funding
+Dance hall | steps: 5 of 6 | status: Active | milestone: Seal the floor
+Winter fair | steps: 3 of 5 | status: Active | milestone: Find helpers
+Mural wall | steps: 0 of 3 | status: Cancelled | milestone: Wall no longer available
 
 [Moments]
 # name | note: one sentence, in their own words (160 characters max). Ask permission first. Shown as Shared memories in the Community wall.
@@ -179,25 +181,16 @@ Warm clothes drive | type: Project | how: Both | reach: Country | town: UK | joi
 # Happening now and coming up. The examples below are fictional: community, council, charity and public-project listings.
 # LABELS ON PEOPLE: who: charity, volunteer, or professional Dietitian (any job title). checks: what you looked up (needed for charity and professional).
 # updated: the date you checked. The label disappears 6 months later. Only add a label after you have really done the check.
-Phone and online safety (example) | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2027-01-08 10:00 to 11:30 | spaces: 8 | join: yes | updated: 2026-12-28 | who: charity | checks: Example: found on the official charity register and contact confirmed. | note: Spot scams, try AI safely. Bring a phone or borrow one. Step-free.
-Repair basics: fix, don't bin (example) | cost: Free | reach: Local | town: Example Town, UK | where: Community hall | when: 2027-01-16 10:00 to 12:30 | spaces: 8 | join: yes | updated: 2026-12-28 | who: volunteer | checks:  | note: Lamps, zips, bikes. All genders welcome. Seats and a quiet corner.
-Gardening you can do seated (example) | cost: Free | reach: Local | town: Example Town, UK | where: Example Park | when: 2027-01-23 11:00 to 12:30 | spaces: 8 | join: yes | updated: 2026-12-28 | who: charity | checks: Example: found on the official charity register and contact confirmed. | note: Raised beds, easy-grip tools, step-free paths. All ages.
-Make a short video on your phone (example) | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2027-01-30 14:00 to 16:00 | spaces: 8 | join: yes | updated: 2026-12-28 | who: volunteer | checks:  | note: Film and edit a story. Under-16s bring an adult.
-Home DIY for beginners (example) | cost: Skill exchange, bring a skill to share | reach: Local | town: Example Town, UK | where: Community hall | when: 2027-02-06 10:00 to 12:00 | spaces: 8 | join: yes | updated: 2026-12-28 | who: volunteer | checks:  | note: Shelves, taps and tools. No experience needed.
-Home-style Indian cooking (example) | cost: Paid £3 for ingredients | reach: Local | town: Example Town, UK | where: Community hall | when: 2027-02-13 17:00 to 19:00 | spaces: 8 | join: yes | updated: 2026-12-28 | who: volunteer | checks:  | note: Allergens: milk, nuts. Tell us yours first. Under-16s bring an adult.
-Eating well after stomach surgery (example) | cost: Free | reach: Local | town: Example Town, UK | where: Health centre room | when: 2027-02-20 10:00 to 11:30 | spaces: 8 | join: yes | updated: 2026-12-28 | who: professional Dietitian | checks: Example: name found on the HCPC register and confirmed it is them. | note: Allergens: milk, egg. Follow your own care team's plan first.
-Craft and chat afternoon | cost: Free | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-17 11:30 to 16:00 | spaces: 8 | note: Drop in any time. Tea provided.
-Street litter pick | cost: Volunteering, bags and refreshments provided | reach: Local | town: Example Town, UK | where: Park gate | when: 2027-01-10 10:00 to 12:00 | spaces: 12 | contact: Tom Hargreaves, at the park gate from 9:45am | note: Bring gloves. We have bags.
-Basketball | cost: Paid £1 per hour | priced: 2026-12-10 | reach: Local | where: Brakenhale School | when: 2026-12-20 14:30 to 15:30 | note: All welcome
-Fix-it morning | cost: Skill exchange, bring a skill to share, 2 hours | reach: Local | town: Example Town, UK | where: Library | when: 2026-12-19 10:00 to 12:30 | spaces: 0 | note: Bring something broken. Waiting list open.
-Winter lights walk | reach: Local | town: Example Town, UK | where: Village green | when: 2026-12-20 16:00 to 17:00 | status: Cancelled | note: Back in the new year
-Tea and skills swap | reach: Local | town: Example Town, UK | where: Community hall | when: 2026-12-21 14:00 to 16:00 | status: Moved | note: Now in the small hall
-Winter coat collection | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2026-12-16 10:00 to 16:00 | updated: 2026-12-10 | note: Example Warm Hearts (a fictional charity) collects clean coats for people in need.
-Food bank volunteer morning | cost: Volunteering, lunch provided | reach: Local | town: Example Town, UK | where: Example Food Bank | when: 2026-12-23 09:30 to 12:30 | spaces: 10 | updated: 2026-12-10 | note: Sort and pack parcels. No experience needed. Run by a fictional charity.
-Free energy-saving advice | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2027-01-06 14:00 to 16:00 | updated: 2026-12-10 | note: Example Advice Desk shows simple ways to cut heating bills. No booking.
-Council budget drop-in | cost: Free | reach: Area | town: Example County, UK | where: Town hall | when: 2026-12-18 17:00 to 19:00 | confirmed: yes | updated: 2026-12-10 | note: Have your say on local services. Run by Example County Council (fictional).
-Repair cafe network meet-up | cost: Free | reach: Area | town: Example County, UK | where: Library | when: 2027-01-09 10:00 to 12:00 | spaces: 20 | note: Meet organisers from nearby towns
-Park tree planting day | cost: Volunteering, tools provided | reach: Local | town: Example Town, UK | where: Example Park | when: 2026-12-19 10:00 to 13:00 | spaces: 30 | updated: 2026-12-10 | note: A public project with the Town Council and Friends of the Park. All ages.
+Phone and online safety (example) | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2027-01-08 10:00 to 11:30 | spaces: 8 | join: yes | updated: 2026-12-28 | who: charity | checks: Example: found on the official charity register and contact confirmed. | access: Step-free | ages: All ages | note: Spot scams, try AI safely. Bring a phone or borrow one.
+Repair basics: fix, don't bin (example) | cost: Free | reach: Local | town: Example Town, UK | where: Community hall | when: 2027-01-16 10:00 to 12:30 | spaces: 8 | join: yes | updated: 2026-12-28 | who: volunteer | checks:  | access: Seats and a quiet corner | ages: All ages | note: Lamps, zips, bikes. Everyone welcome.
+Gardening you can do seated (example) | cost: Free | reach: Local | town: Example Town, UK | where: Example Park | when: 2027-01-23 11:00 to 12:30 | spaces: 8 | join: yes | updated: 2026-12-28 | who: charity | checks: Example: found on the official charity register and contact confirmed. | access: Step-free paths, raised beds | ages: All ages | note: Easy-grip tools to borrow.
+Make a short video on your phone (example) | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2027-01-30 14:00 to 16:00 | spaces: 8 | join: yes | updated: 2026-12-28 | who: volunteer | checks:  | access: Ask us about access | ages: All ages, under-16s with an adult | note: Film and edit a story.
+Home DIY for beginners (example) | cost: Skill exchange, bring a skill to share | reach: Local | town: Example Town, UK | where: Community hall | when: 2027-02-06 10:00 to 12:00 | spaces: 8 | join: yes | updated: 2026-12-28 | who: volunteer | checks:  | access: Ask us about access | ages: Adults | note: Shelves, taps and tools. No experience needed.
+Home-style Indian cooking (example) | cost: Paid £3 for ingredients | reach: Local | town: Example Town, UK | where: Community hall | when: 2027-02-13 17:00 to 19:00 | spaces: 8 | join: yes | updated: 2026-12-28 | who: volunteer | checks:  | access: Ask us about access | ages: All ages, under-16s with an adult | note: Allergens: milk, nuts. Tell us yours first.
+Eating well after stomach surgery (example) | cost: Free | reach: Local | town: Example Town, UK | where: Health centre room | when: 2027-02-20 10:00 to 11:30 | spaces: 8 | join: yes | updated: 2026-12-28 | who: professional Dietitian | checks: Example: name found on the HCPC register and confirmed it is them. | access: Step-free, seated | ages: Adults | note: Allergens: milk, egg. Follow your own care team's plan first.
+Street litter pick | cost: Volunteering, bags and refreshments provided | reach: Local | town: Example Town, UK | where: Park gate | when: 2027-01-10 10:00 to 12:00 | spaces: 12 | contact: Tom Hargreaves, at the park gate from 9:45am | access: Outdoors, uneven ground | ages: All ages, under-16s with an adult | note: Bring gloves. We have bags.
+Free energy-saving advice | cost: Free | reach: Local | town: Example Town, UK | where: Library | when: 2027-01-06 14:00 to 16:00 | updated: 2026-12-10 | access: Ask us about access | ages: Adults | note: Example Advice Desk shows simple ways to cut heating bills. No booking.
+Repair cafe network meet-up | cost: Free | reach: Area | town: Example County, UK | where: Library | when: 2027-01-09 10:00 to 12:00 | spaces: 20 | access: Ask us about access | ages: Adults | note: Meet organisers from nearby towns
 
 [Contact us]
 # Method | details   (emails and phone numbers become links automatically)
